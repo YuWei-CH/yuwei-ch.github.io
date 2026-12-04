@@ -261,6 +261,14 @@ export const zh: SiteConfig = {
   ],
   projects: [
     {
+      id: "vllm-spec-decode",
+      name: "vLLM 投机解码优化（2026 年 11–12 月）",
+      description:
+        "解决混合 GDN–注意力模型中投机解码的性能瓶颈，涉及 CUDA Graph、循环状态、KV Cache 分配与 CPU 调度。重新设计自适应验证机制，引入面向请求的代价建模与 CUDA Graph 选择；在单张 H100 上 256 并发请求下，吞吐量最高达到上游 DFlash 的 1.82 倍。",
+      link: "",
+      skills: ["vLLM", "Speculative Decoding", "LLM Inference", "CUDA Graphs", "KV Cache"],
+    },
+    {
       id: "iree",
       name: "IREE MLIR 编译器与运行时（2026 年 2–5 月）",
       description:

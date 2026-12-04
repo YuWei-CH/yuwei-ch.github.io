@@ -1,5 +1,13 @@
 export const projects = [
   {
+    id: "vllm-spec-decode",
+    name: "Optimizing Speculative Decoding in vLLM (Nov–Dec 2026)",
+    description:
+      "Resolved speculative decoding bottlenecks in hybrid GDN–attention models, targeting CUDA graphs, recurrent states, KV-cache allocation, and CPU scheduling. Redesigned adaptive verification with request-aware cost modeling and CUDA graph selection, achieving up to 1.82× the throughput of upstream DFlash at 256 concurrent requests on a single H100.",
+    link: "",
+    skills: ["vLLM", "Speculative Decoding", "LLM Inference", "CUDA Graphs", "KV Cache"],
+  },
+  {
     id: "iree",
     name: "IREE MLIR Compiler & Runtime (Feb–May 2026)",
     description:
